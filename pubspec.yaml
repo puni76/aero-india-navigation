@@ -48,6 +48,8 @@ dependencies:
   connectivity_plus: ^7.3.2
   cached_network_image: ^4.0.3
   flutter_svg: ^2.4.0
+  uuid: ^4.6.0
+  logger: ^2.8.0
 
 dev_dependencies:
   flutter_test:
