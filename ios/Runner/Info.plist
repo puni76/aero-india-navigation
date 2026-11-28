@@ -68,8 +68,6 @@
 	</array>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Aero India Navigation uses your location for outdoor wayfinding around the exhibition venue.</string>
-	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-	<string>Aero India Navigation may use location while navigating so outdoor routes stay accurate.</string>
 	<key>NSBluetoothAlwaysUsageDescription</key>
 	<string>Aero India Navigation uses Bluetooth to detect nearby indoor beacons for positioning.</string>
 	<key>NSBluetoothPeripheralUsageDescription</key>
@@ -80,7 +78,5 @@
 	<string>Aero India Navigation needs photo library access so admins can upload venue floor plans.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>Aero India Navigation may save exported map images to your photo library.</string>
-	<key>NSMicrophoneUsageDescription</key>
-	<string>Microphone access may be required when capturing media for map administration.</string>
 </dict>
 </plist>
